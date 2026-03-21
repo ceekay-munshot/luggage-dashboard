@@ -1,10 +1,7 @@
 {
   "functions": {
-    "api/fetch-brand.js": {
+    "api/*.js": {
       "maxDuration": 60
-    },
-    "api/fetch-insight.js": {
-      "maxDuration": 35
     }
   }
 }
