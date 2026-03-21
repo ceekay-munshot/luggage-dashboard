@@ -1,4 +1,9 @@
 {
+  "rewrites": [
+    { "source": "/api/fetch-brand", "destination": "/api/fetch-brand" },
+    { "source": "/api/fetch-insight", "destination": "/api/fetch-insight" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
   "functions": {
     "api/*.js": {
       "maxDuration": 60
